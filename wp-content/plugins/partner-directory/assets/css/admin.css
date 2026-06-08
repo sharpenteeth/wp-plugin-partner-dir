@@ -1,0 +1,13 @@
+.partner-directory-meta .partner-directory-logo-preview {
+	margin-bottom: 0.75rem;
+	min-height: 60px;
+}
+
+.partner-directory-meta .partner-directory-logo-preview img {
+	max-width: 200px;
+	max-height: 120px;
+	height: auto;
+	border: 1px solid #ccd0d4;
+	padding: 4px;
+	background: #fff;
+}
